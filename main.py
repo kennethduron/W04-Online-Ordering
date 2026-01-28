@@ -44,3 +44,4 @@ for order in orders:
     print(order.get_shipping_label())
     print(f"Total Cost: ${order.get_total_cost():.2f}")
     print("-" * 40)
+    
